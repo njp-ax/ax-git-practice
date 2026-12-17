@@ -6,3 +6,7 @@ My first GitHub practice project
 - Learning Git and GitHub
 - Using VS Code
 - Practicing AI Coding
+
+## Branch Practice
+
+This is my first feature branch.
